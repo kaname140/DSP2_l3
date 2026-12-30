@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.pytest_cache/
+
+# Generated locally on first launch
+/media/*.task
+/media/*.part
+/media/*.wav
